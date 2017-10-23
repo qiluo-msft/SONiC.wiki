@@ -4,7 +4,7 @@
 ```
 	$ sudo apt-get install cmake libgtest-dev
 	$ cd /usr/src/gtest && sudo cmake . && sudo make && sudo mv libg* /usr/lib/; cd -
-	$ g++ test.cpp -o test.exe -lgtest -pthread && ./test.exe
+	$ g++ test.cpp -o test -lgtest -pthread && ./test
 ```	
 2. Use repo local Google Test submodule, eg https://github.com/Azure/sonic-swss-common/tree/v1.0.1
 
