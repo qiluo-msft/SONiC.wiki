@@ -6,12 +6,12 @@
 	$ cd /usr/src/gtest && sudo cmake . && sudo make && sudo mv libg* /usr/lib/; cd -
 	$ g++ test.cpp -o test -lgtest -pthread && ./test
 ```	
-2. Use repo local Google Test submodule, eg https://github.com/Azure/sonic-swss-common/tree/v1.0.1
+~~2. Use repo local Google Test submodule, eg https://github.com/Azure/sonic-swss-common/tree/v1.0.1~~
 
 ## Build with Google Test
 ```
 $ ./autogen.sh
-$ ./configure --enable-gtest --enable-debug 'CXXFLAGS=-O0 -g'
+$ ./configure --enable-debug 'CXXFLAGS=-O0 -g'
 $ make clean
 $ GCC_COLORS=1 make
 ```
