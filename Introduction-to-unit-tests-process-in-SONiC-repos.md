@@ -1,6 +1,6 @@
 # [Google Test](https://github.com/google/googletest)
-## Prepare Google Test environment (2 options)
-1. Install Google Test DEB package: https://stackoverflow.com/questions/13513905/how-to-setup-googletest-as-a-shared-library-on-linux/41954177#41954177
+## Prepare Google Test environment
+1. Install Google Test DEB package. ref: https://stackoverflow.com/questions/13513905/how-to-setup-googletest-as-a-shared-library-on-linux/41954177#41954177
 ```
 	$ sudo apt-get install cmake libgtest-dev
 	$ cd /usr/src/gtest && sudo cmake . && sudo make && sudo mv libg* /usr/lib/; cd -
